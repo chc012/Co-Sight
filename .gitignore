@@ -3,8 +3,8 @@
 *.log
 *.swp
 .coverage
-venv/
-.venv/
+venv*
+.venv*
 *.egg-info
 .obsidian
 build/
@@ -23,3 +23,5 @@ work_space/**
 .cursorindexingignore
 .specstory
 scripts/*
+
+.DS_Store
